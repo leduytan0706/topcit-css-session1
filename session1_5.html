@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+
+        body{
+            margin: 0;
+            padding: 0;
+        }
+
+        .background{
+            background-color:deepskyblue;
+            color: white;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container{
+            width: 30%;
+            margin: auto;
+            height: 350px;
+            background-color: #f2994a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .icon{
+            width: 50px;
+            height: 50px;
+        }
+
+        .form{
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .form-field{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .form-input{
+                width: 100%;
+                padding: 10px;
+                background-color: transparent;
+                color: white;
+                outline: none;
+                border: 2px solid white;
+                border-radius: 5px;
+            }
+
+            input::placeholder {
+                color: white; /* Sets the placeholder color to red */
+            }
+
+            .form-submit{
+                background-color: #9b51e0;
+                color: white;
+                width: 100%;
+                height: auto;
+                padding: 10px 0;
+                border: none;
+                border-radius: 5px;
+                box-shadow: 0 2px 4px 2px rgba(0, 0, 0, 0.222);
+            }
+            
+        }
+
+        .forgotPassword {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            a{
+                text-decoration: none;
+                color: white;
+                font-size: 13px;
+
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="background">
+        <div class="container">
+            <div class="icon">
+                <img 
+                    src="./avatar.svg" 
+                    alt=""
+                    class="icon"
+                />
+            </div>
+            <form 
+                action="" 
+                class="form"
+            >
+                <div class="form-field">
+                    <input 
+                        type="text" 
+                        name="username" 
+                        id="username"
+                        class="form-input"
+                        placeholder="USERNAME"
+                    />
+                </div>
+                <div class="form-field">
+                    <input 
+                        type="password" 
+                        name="password" 
+                        id="password"
+                        class="form-input"
+                        placeholder="PASSWORD"
+                    />
+                </div>
+                <div class="form-field">
+                    <button
+                        type="submit"
+                        class="form-submit"
+                    >
+                        LOGIN
+                    </button>
+                </div>
+                <div class="forgotPassword">
+                    <a href="">Forgot password?</a>
+                </div>
+            </form>
+            
+        </div>
+    </div>
+</body>
+</html>

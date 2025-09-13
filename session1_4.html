@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+
+        body{
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            padding: 3rem;
+            height: auto;
+            width: 100%;
+            /* background-color: grey; */
+            display: flex;
+            gap: calc(100px*sqrt(2)/4);
+            /* gap:  */
+        }
+
+        .left-container{
+            width: 75%;
+            margin-top: 150px;
+            height: auto;
+            /* background-color: grey; */
+        }
+
+        .upper-grid, .lower-grid{
+            height: 150px;
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+
+        }
+
+        .left-block{
+            
+        }
+
+        .upper-grid .left-block:nth-of-type(odd){
+            background-color: orange;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .lower-grid .left-block:nth-of-type(even){
+            background-color: orange;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+
+        .right-container{
+            width: 25%;
+            height: auto;
+            /* background-color: aqua; */
+            display: flex;
+            flex-direction: column;
+            gap: calc(100px*sqrt(2)*0.6);
+        }
+
+        .right-block{
+            background-color:dodgerblue;
+            width: 200px;
+            height: 200px;
+            transform: rotate(45deg);
+            /* opacity: 0.5; */
+            /* margin-bottom: calc(100px*sqrt(2)*0.6); */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="left-container">
+            <div class="upper-grid">
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+            </div>
+            <div class="lower-grid">
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+                <div class="left-block"></div>
+            </div>
+
+        </div>
+        <div class="right-container">
+            <div class="right-block"></div>
+            <div class="right-block"></div>
+            <div class="right-block"></div>
+        </div>
+    </div>
+</body>
+</html>
